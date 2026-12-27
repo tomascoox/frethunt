@@ -12,7 +12,7 @@
     "@ducanh2912/next-pwa": "^10.2.9",
     "@next/third-parties": "^16.5.3",
     "@supabase/ssr": "^0.12.7",
-    "@supabase/supabase-js": "^2.120.1",
+    "@supabase/supabase-js": "^2.121.0",
     "@vercel/analytics": "^1.6.1",
     "canvas-confetti": "^1.9.4",
     "next": "16.5.3",
@@ -21,7 +21,7 @@
     "tone": "^15.1.22"
   },
   "devDependencies": {
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@tailwindcss/postcss": "^4",
     "@types/canvas-confetti": "^1.9.0",
     "@types/node": "^20",
